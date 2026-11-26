@@ -1,0 +1,70 @@
+# 🌐 NetPulse — 30-Day Network Protocols, Proxies & Wire-Level Systems Challenge
+
+> **30 Days. 30 Wire-Level Networking & Edge Proxy Primitives Built From Scratch in Pure Node.js. Zero External Frameworks.**
+
+Following the completion of **[DevPulse](https://github.com/roh155/devpulse)** (V8 internals, lock-free concurrency, and distributed storage engines), **NetPulse** drops down to the OS socket and wire-protocol layer (`node:net`, `node:dgram`, `node:tls`, `node:http2`) to engineer network infrastructure from first principles.
+
+---
+
+## 🎯 Core Engineering Principles
+- **Zero Third-Party Dependencies:** Built exclusively using Node.js native networking and binary buffer primitives (`net`, `dgram`, `tls`, `http2`, `crypto`, `Buffer`, `DataView`).
+- **Wire-Level Protocol Mastery:** Hand-crafted binary framing, RFC-compliant packet parsing, socket backpressure management, and connection pooling.
+- **Deterministic CLI Benchmarks:** Every daily module includes self-contained local socket simulations, failover drills, and latency/throughput telemetry tables.
+
+---
+
+## 🗺️ 30-Day Curriculum & Progress Tracker
+
+### Phase 1: Raw Sockets, Binary Framing & L4 Protocols (Days 1–10)
+| Day | Module | Core Concepts & Wire Primitives | Status |
+| :--- | :--- | :--- | :--- |
+| **Day 01** | [`Day-01-TCPLoadBalancer`](./Day-01-TCPLoadBalancer/tcpLoadBalancer.js) | Full-duplex `node:net` stream piping, Least-Connections routing, active TCP handshake probes & failover | ✅ Completed |
+| **Day 02** | `Day-02-UDPDnsResolver` | RFC 1035 binary DNS packet parser, label compression pointers, authoritative UDP (`node:dgram`) resolver | ✅ Completed |
+| **Day 03** | `Day-03-RESPWireServer` | Custom Redis Serialization Protocol (RESP2/RESP3) TCP parser, pipelining & in-memory command router | ⏳ Upcoming |
+| **Day 04** | `Day-04-TLSHandshakeInspector` | `node:tls` ALPN negotiation, X.509 certificate chain verification, cipher suite & SNI router | ⏳ Upcoming |
+| **Day 05** | `Day-05-SOCKS5Proxy` | RFC 1928 SOCKS5 binary authentication, `CONNECT` command tunneling & bidirectional relay | ⏳ Upcoming |
+| **Day 06** | `Day-06-TCPConnectionPool` | Upstream socket pooling, idle eviction, keep-alive health checks & queue backpressure | ⏳ Upcoming |
+| **Day 07** | `Day-07-WireProtocolRPC` | Custom length-prefixed binary RPC protocol with correlation IDs, multiplexing & timeout cancellation | ⏳ Upcoming |
+| **Day 08** | `Day-08-UDPReliableTransport` | Custom ARQ (Automatic Repeat reQuest), sequence ACKs, sliding window & packet-loss recovery over UDP | ⏳ Upcoming |
+| **Day 09** | `Day-09-HAProxyProtocolV2` | Binary PROXY protocol v2 header parser/injector for preserving client source IPs behind L4 proxies | ⏳ Upcoming |
+| **Day 10** | `Day-10-L4CircuitBreaker` | Sliding-window failure detector, half-open probe recovery & upstream latency outlier ejection | ⏳ Upcoming |
+
+### Phase 2: HTTP/2, WebSockets & L7 Reverse Proxies (Days 11–20)
+| Day | Module | Core Concepts & Wire Primitives | Status |
+| :--- | :--- | :--- | :--- |
+| **Day 11** | `Day-11-RawWebSocketServer` | RFC 6455 HTTP `Upgrade` handshake, XOR payload unmasking, fragmentation & Ping/Pong control frames | ⏳ Upcoming |
+| **Day 12** | `Day-12-HTTP11KeepAliveParser` | Zero-dependency HTTP/1.1 incremental state-machine parser, `Transfer-Encoding: chunked` & pipelining | ⏳ Upcoming |
+| **Day 13** | `Day-13-HTTP2StreamMultiplexer` | `node:http2` binary frame inspection, stream prioritization, flow-control windows & server push | ⏳ Upcoming |
+| **Day 14** | `Day-14-SSEFanOutBroker` | High-concurrency Server-Sent Events broker with `Last-Event-ID` replay buffer & backpressure shedding | ⏳ Upcoming |
+| **Day 15** | `Day-15-L7ReverseProxy` | Path/Host header routing, `X-Forwarded-*` injection, retry budgets & response caching | ⏳ Upcoming |
+| **Day 16** | `Day-16-AdaptiveLoadShedder` | Little's Law concurrency limiter, latency-gradient backpressure & `503 Retry-After` shedding | ⏳ Upcoming |
+| **Day 17** | `Day-17-EdgeHTTPCache` | RFC 9111 `Cache-Control` / `ETag` validator, stale-while-revalidate & request coalescing (singleflight) | ⏳ Upcoming |
+| **Day 18** | `Day-18-ZeroCopyFileStreamer` | HTTP `Range` partial-content (`206`) byte-range server with `fs.createReadStream` backpressure | ⏳ Upcoming |
+| **Day 19** | `Day-19-gRPCWireFramer` | Length-prefixed gRPC message framing (`Compressed-Flag` + 4-byte length) over HTTP/2 | ⏳ Upcoming |
+| **Day 20** | `Day-20-APIGatewayAuthEdge` | Zero-dependency HMAC-SHA256 JWT verifier, token-bucket edge rate limiter & RBAC policy engine | ⏳ Upcoming |
+
+### Phase 3: Distributed Tunnels, Telemetry & Capstone Gateway (Days 21–30)
+| Day | Module | Core Concepts & Wire Primitives | Status |
+| :--- | :--- | :--- | :--- |
+| **Day 21** | `Day-21-ReverseTunnelAgent` | `ngrok`-style NAT traversal tunnel multiplexing public ingress over a persistent outbound control socket | ⏳ Upcoming |
+| **Day 22** | `Day-22-WireLatencyProfiler` | Passive TCP proxy measuring DNS, TCP connect, TLS handshake, TTFB & p99 tail-latency histograms | ⏳ Upcoming |
+| **Day 23** | `Day-23-DistributedRateSync` | Gossip-synchronized edge rate-limit counters across multiple proxy instances | ⏳ Upcoming |
+| **Day 24** | `Day-24-CanaryTrafficSplitter` | Deterministic weighted traffic splitting, header-based sticky routing & shadow traffic mirroring | ⏳ Upcoming |
+| **Day 25** | `Day-25-ZeroDowntimeReload` | Graceful worker draining (`SIGTERM`), socket handoff & in-flight request completion | ⏳ Upcoming |
+| **Day 26** | `Day-26-DDoSSynFloodGuard` | Per-IP connection rate tracking, slowloris header-timeout defense & tarpit throttling | ⏳ Upcoming |
+| **Day 27** | `Day-27-ServiceMeshSidecar` | Transparent inbound/outbound mTLS sidecar proxy with dynamic service discovery | ⏳ Upcoming |
+| **Day 28** | `Day-28-BGPStyleAnycastRouter` | Health-weighted multi-region edge routing with latency-based failover | ⏳ Upcoming |
+| **Day 29** | `Day-29-ChaosNetworkInjector` | Programmable fault-injection proxy (packet delay, jitter, bandwidth throttling & random connection resets) | ⏳ Upcoming |
+| **Day 30** | `Day-30-NetPulseCapstone` | **Grand Finale:** Unified L4/L7 Edge Gateway (`NetPulse Core`) with TLS, Rate Limiting, Circuit Breaking & Live Telemetry | ⏳ Upcoming |
+
+---
+
+## 🚀 Running Any Module Locally
+
+```bash
+# Clone the repository
+git clone [https://github.com/roh155/netpulse.git](https://github.com/roh155/netpulse.git)
+cd netpulse
+
+# Run Day 1: Layer-4 TCP Load Balancer
+node Day-01-TCPLoadBalancer/tcpLoadBalancer.js
