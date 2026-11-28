@@ -20,8 +20,13 @@ Following the completion of **[DevPulse](https://github.com/roh155/devpulse)** (
 | :--- | :--- | :--- | :--- |
 | **Day 01** | [`Day-01-TCPLoadBalancer`](./Day-01-TCPLoadBalancer/tcpLoadBalancer.js) | Full-duplex `node:net` stream piping, Least-Connections routing, active TCP handshake probes & failover | ✅ Completed |
 | **Day 02** | [`Day-02-UDPDnsResolver`](./Day-02-UDPDnsResolver/dnsWireResolver.js) | RFC 1035 binary DNS packet parser, label compression pointers, authoritative UDP (`node:dgram`) resolver | ✅ Completed |
+<<<<<<< HEAD
 | **Day 03** | `Day-03-RESPWireServer` | Custom Redis Serialization Protocol (RESP2/RESP3) TCP parser, pipelining & in-memory command router | ⏳ Upcoming |
 | **Day 04** | [`Day-04-TLSHandshakeInspector`](./Day-04-TLSHandshakeInspector/tlsInspector.js) | `node:tls` ALPN negotiation, X.509 certificate chain verification, cipher suite & SNI router | ✅ Completed |
+=======
+| **Day 03** | [`Day-03-RESPWireServer`](./Day-03-RESPWireServer/respServer.js) | Custom Redis Serialization Protocol (RESP2/RESP3) TCP parser, pipelining & in-memory command router | ✅ Completed |
+| **Day 04** | `Day-04-TLSHandshakeInspector` | `node:tls` ALPN negotiation, X.509 certificate chain verification, cipher suite & SNI router | ⏳ Upcoming |
+>>>>>>> 583e5b61467cffffd8de39ee6fa84453dd18dbd3
 | **Day 05** | `Day-05-SOCKS5Proxy` | RFC 1928 SOCKS5 binary authentication, `CONNECT` command tunneling & bidirectional relay | ⏳ Upcoming |
 | **Day 06** | `Day-06-TCPConnectionPool` | Upstream socket pooling, idle eviction, keep-alive health checks & queue backpressure | ⏳ Upcoming |
 | **Day 07** | `Day-07-WireProtocolRPC` | Custom length-prefixed binary RPC protocol with correlation IDs, multiplexing & timeout cancellation | ⏳ Upcoming |
