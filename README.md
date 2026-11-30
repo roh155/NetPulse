@@ -23,7 +23,7 @@ Following the completion of **[DevPulse](https://github.com/roh155/devpulse)** (
 | **Day 03** | [`Day-03-RESPWireServer`](./Day-03-RESPWireServer/respServer.js) | Custom Redis Serialization Protocol (RESP2/RESP3) TCP parser, pipelining & in-memory command router | ✅ Completed |
 | **Day 04** | [`Day-04-TLSHandshakeInspector`](./Day-04-TLSHandshakeInspector/tlsInspector.js) | `node:tls` ALPN negotiation, X.509 certificate chain verification, cipher suite & SNI router | ✅ Completed |
 | **Day 05** | [`Day-05-SOCKS5Proxy`](./Day-05-SOCKS5Proxy/socks5Proxy.js) | RFC 1928 SOCKS5 binary authentication, `CONNECT` command tunneling & bidirectional relay | ✅ Completed |
-| **Day 06** | `Day-06-TCPConnectionPool` | Upstream socket pooling, idle eviction, keep-alive health checks & queue backpressure | ⏳ Upcoming |
+| **Day 06** | [`Day-06-TCPConnectionPool`](./Day-06-TCPConnectionPool/tcpConnectionPool.js) | Upstream socket pooling, idle eviction, keep-alive health checks & queue backpressure | ✅ Completed |
 | **Day 07** | `Day-07-WireProtocolRPC` | Custom length-prefixed binary RPC protocol with correlation IDs, multiplexing & timeout cancellation | ⏳ Upcoming |
 | **Day 08** | `Day-08-UDPReliableTransport` | Custom ARQ (Automatic Repeat reQuest), sequence ACKs, sliding window & packet-loss recovery over UDP | ⏳ Upcoming |
 | **Day 09** | `Day-09-HAProxyProtocolV2` | Binary PROXY protocol v2 header parser/injector for preserving client source IPs behind L4 proxies | ⏳ Upcoming |
