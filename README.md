@@ -27,7 +27,7 @@ Following the completion of **[DevPulse](https://github.com/roh155/devpulse)** (
 | **Day 07** | [`Day-07-WireProtocolRPC`](./Day-07-WireProtocolRPC/wireRpc.js) | Custom length-prefixed binary RPC protocol with correlation IDs, multiplexing & timeout cancellation | ✅ Completed|
 | **Day 08** | [`Day-08-UDPReliableTransport`](./Day-08-UDPReliableTransport/reliableUdp.js) | Custom ARQ (Automatic Repeat reQuest), sequence ACKs, sliding window & packet-loss recovery over UDP | ✅ Completed |
 | **Day 09** | [`Day-09-HAProxyProtocolV2`](./Day-09-HAProxyProtocolV2/proxyProtocolV2.js) | Binary PROXY protocol v2 header parser/injector for preserving client source IPs behind L4 proxies | ✅ Completed |
-| **Day 10** | `Day-10-L4CircuitBreaker` | Sliding-window failure detector, half-open probe recovery & upstream latency outlier ejection | ⏳ Upcoming |
+| **Day 10** | [`Day-10-L4CircuitBreaker`](./Day-10-L4CircuitBreaker/l4CircuitBreaker.js) | Sliding-window failure detector, half-open probe recovery & upstream latency outlier ejection | ✅ Completed |
 
 ### Phase 2: HTTP/2, WebSockets & L7 Reverse Proxies (Days 11–20)
 | Day | Module | Core Concepts & Wire Primitives | Status |
