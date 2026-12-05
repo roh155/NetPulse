@@ -32,7 +32,7 @@ Following the completion of **[DevPulse](https://github.com/roh155/devpulse)** (
 ### Phase 2: HTTP/2, WebSockets & L7 Reverse Proxies (Days 11–20)
 | Day | Module | Core Concepts & Wire Primitives | Status |
 | :--- | :--- | :--- | :--- |
-| **Day 11** | `Day-11-RawWebSocketServer` | RFC 6455 HTTP `Upgrade` handshake, XOR payload unmasking, fragmentation & Ping/Pong control frames | ⏳ Upcoming |
+| **Day 11** | [`Day-11-RawWebSocketServer`](./Day-11-RawWebSocketServer/rawWebSocketServer.js) | RFC 6455 HTTP `Upgrade` handshake, XOR payload unmasking, fragmentation & Ping/Pong control frames |  ✅ Completed |
 | **Day 12** | `Day-12-HTTP11KeepAliveParser` | Zero-dependency HTTP/1.1 incremental state-machine parser, `Transfer-Encoding: chunked` & pipelining | ⏳ Upcoming |
 | **Day 13** | `Day-13-HTTP2StreamMultiplexer` | `node:http2` binary frame inspection, stream prioritization, flow-control windows & server push | ⏳ Upcoming |
 | **Day 14** | `Day-14-SSEFanOutBroker` | High-concurrency Server-Sent Events broker with `Last-Event-ID` replay buffer & backpressure shedding | ⏳ Upcoming |
