@@ -35,7 +35,7 @@ Following the completion of **[DevPulse](https://github.com/roh155/devpulse)** (
 | **Day 11** | [`Day-11-RawWebSocketServer`](./Day-11-RawWebSocketServer/rawWebSocketServer.js) | RFC 6455 HTTP `Upgrade` handshake, XOR payload unmasking, fragmentation & Ping/Pong control frames |  ✅ Completed |
 | **Day 12** | [`Day-12-HTTP11KeepAliveParser`](./Day-12-HTTP2BinaryFramer/http2Framer.js) | Zero-dependency HTTP/1.1 incremental state-machine parser, `Transfer-Encoding: chunked` & pipelining | ✅ Completed |
 | **Day 13** | [`Day-13-HTTP2StreamMultiplexer`](./Day-13-L7ReverseProxy/l7ReverseProxy.js) | `node:http2` binary frame inspection, stream prioritization, flow-control windows & server push | ✅ Completed |
-| **Day 14** | `Day-14-SSEFanOutBroker` | High-concurrency Server-Sent Events broker with `Last-Event-ID` replay buffer & backpressure shedding | ⏳ Upcoming |
+| **Day 14** | [`Day-14-SSEFanOutBroker`](./Day-14-RateLimiterMiddleware/rateLimiter.js) | High-concurrency Server-Sent Events broker with `Last-Event-ID` replay buffer & backpressure shedding | ✅ Completed |
 | **Day 15** | `Day-15-L7ReverseProxy` | Path/Host header routing, `X-Forwarded-*` injection, retry budgets & response caching | ⏳ Upcoming |
 | **Day 16** | `Day-16-AdaptiveLoadShedder` | Little's Law concurrency limiter, latency-gradient backpressure & `503 Retry-After` shedding | ⏳ Upcoming |
 | **Day 17** | `Day-17-EdgeHTTPCache` | RFC 9111 `Cache-Control` / `ETag` validator, stale-while-revalidate & request coalescing (singleflight) | ⏳ Upcoming |
