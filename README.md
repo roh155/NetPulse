@@ -37,7 +37,7 @@ Following the completion of **[DevPulse](https://github.com/roh155/devpulse)** (
 | **Day 13** | [`Day-13-HTTP2StreamMultiplexer`](./Day-13-L7ReverseProxy/l7ReverseProxy.js) | `node:http2` binary frame inspection, stream prioritization, flow-control windows & server push | ✅ Completed |
 | **Day 14** | [`Day-14-SSEFanOutBroker`](./Day-14-RateLimiterMiddleware/rateLimiter.js) | High-concurrency Server-Sent Events broker with `Last-Event-ID` replay buffer & backpressure shedding | ✅ Completed |
 | **Day 15** | [`Day-15-L7ReverseProxy`](./Day-15-HTTPCachingProxy/httpCachingProxy.js) | Path/Host header routing, `X-Forwarded-*` injection, retry budgets & response caching |  ✅ Completed|
-| **Day 16** | `Day-16-AdaptiveLoadShedder` | Little's Law concurrency limiter, latency-gradient backpressure & `503 Retry-After` shedding | ⏳ Upcoming |
+| **Day 16** | [`Day-16-AdaptiveLoadShedder`](./Day-16-SSERealTimeBroker/sseBroker.js) | Little's Law concurrency limiter, latency-gradient backpressure & `503 Retry-After` shedding | ✅ Completed |
 | **Day 17** | `Day-17-EdgeHTTPCache` | RFC 9111 `Cache-Control` / `ETag` validator, stale-while-revalidate & request coalescing (singleflight) | ⏳ Upcoming |
 | **Day 18** | `Day-18-ZeroCopyFileStreamer` | HTTP `Range` partial-content (`206`) byte-range server with `fs.createReadStream` backpressure | ⏳ Upcoming |
 | **Day 19** | `Day-19-gRPCWireFramer` | Length-prefixed gRPC message framing (`Compressed-Flag` + 4-byte length) over HTTP/2 | ⏳ Upcoming |
