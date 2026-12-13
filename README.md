@@ -40,7 +40,7 @@ Following the completion of **[DevPulse](https://github.com/roh155/devpulse)** (
 | **Day 16** | [`Day-16-AdaptiveLoadShedder`](./Day-16-SSERealTimeBroker/sseBroker.js) | Little's Law concurrency limiter, latency-gradient backpressure & `503 Retry-After` shedding | ✅ Completed |
 | **Day 17** | [`Day-17-EdgeHTTPCache`](./Day-17-gRPCProtobufEngine/grpcEngine.js) | RFC 9111 `Cache-Control` / `ETag` validator, stale-while-revalidate & request coalescing (singleflight) | ✅ Completed |
 | **Day 18** | [`Day-18-ZeroCopyFileStreamer`](./Day-18-ZeroTrustAuthGateway/zeroTrustGateway.js) | HTTP `Range` partial-content (`206`) byte-range server with `fs.createReadStream` backpressure | ✅ Completed |
-| **Day 19** | `Day-19-gRPCWireFramer` | Length-prefixed gRPC message framing (`Compressed-Flag` + 4-byte length) over HTTP/2 | ⏳ Upcoming |
+| **Day 19** |[ `Day-19-gRPCWireFramer`](./Day-19-MultipartUploadGateway/multipartGateway.js) | Length-prefixed gRPC message framing (`Compressed-Flag` + 4-byte length) over HTTP/2 | ✅ Completed |
 | **Day 20** | `Day-20-APIGatewayAuthEdge` | Zero-dependency HMAC-SHA256 JWT verifier, token-bucket edge rate limiter & RBAC policy engine | ⏳ Upcoming |
 
 ### Phase 3: Distributed Tunnels, Telemetry & Capstone Gateway (Days 21–30)
