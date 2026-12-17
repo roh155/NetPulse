@@ -46,9 +46,9 @@ Following the completion of **[DevPulse](https://github.com/roh155/devpulse)** (
 ### Phase 3: Distributed Tunnels, Telemetry & Capstone Gateway (Days 21–30)
 | Day | Module | Core Concepts & Wire Primitives | Status |
 | :--- | :--- | :--- | :--- |
-| **Day 21** | `Day-21-ReverseTunnelAgent` | `ngrok`-style NAT traversal tunnel multiplexing public ingress over a persistent outbound control socket | ⏳ Upcoming |
-| **Day 22** | `Day-22-WireLatencyProfiler` | Passive TCP proxy measuring DNS, TCP connect, TLS handshake, TTFB & p99 tail-latency histograms | ⏳ Upcoming |
-| **Day 23** | `Day-23-DistributedRateSync` | Gossip-synchronized edge rate-limit counters across multiple proxy instances | ⏳ Upcoming |
+| **Day 21** | [`Day-21-ReverseTunnelAgent`](./Day-21-CircuitBreakerBulkhead/resilienceEngine.js) | `ngrok`-style NAT traversal tunnel multiplexing public ingress over a persistent outbound control socket | ✅ Completed |
+| **Day 22** | [`Day-22-WireLatencyProfiler`](./Day-22-DistributedRateLimiter/distributedRateLimiter.js) | Passive TCP proxy measuring DNS, TCP connect, TLS handshake, TTFB & p99 tail-latency histograms | ✅ Completed |
+| **Day 23** | [`Day-23-DistributedRateSync`](./Day-23-L4TcpLoadBalancer/l4LoadBalancer.js) | Gossip-synchronized edge rate-limit counters across multiple proxy instances | ✅ Completed |
 | **Day 24** | `Day-24-CanaryTrafficSplitter` | Deterministic weighted traffic splitting, header-based sticky routing & shadow traffic mirroring | ⏳ Upcoming |
 | **Day 25** | `Day-25-ZeroDowntimeReload` | Graceful worker draining (`SIGTERM`), socket handoff & in-flight request completion | ⏳ Upcoming |
 | **Day 26** | `Day-26-DDoSSynFloodGuard` | Per-IP connection rate tracking, slowloris header-timeout defense & tarpit throttling | ⏳ Upcoming |
