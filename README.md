@@ -52,7 +52,7 @@ Following the completion of **[DevPulse](https://github.com/roh155/devpulse)** (
 | **Day 24** | [`Day-24-CanaryTrafficSplitter`](./Day-24-TlsSniRouter/tlsSniRouter.js) | Deterministic weighted traffic splitting, header-based sticky routing & shadow traffic mirroring | ✅ Completed |
 | **Day 25** | [`Day-25-ZeroDowntimeReload`](./Day-25-DistributedWALRaft/raftWalNode.js) | Graceful worker draining (`SIGTERM`), socket handoff & in-flight request completion | ✅ Completed |
 | **Day 26** | [`Day-26-DDoSSynFloodGuard`](./Day-26-PubSubMessageBroker/pubsubBroker.js) | Per-IP connection rate tracking, slowloris header-timeout defense & tarpit throttling |  ✅ Completed |
-| **Day 27** | `Day-27-ServiceMeshSidecar` | Transparent inbound/outbound mTLS sidecar proxy with dynamic service discovery | ⏳ Upcoming |
+| **Day 27** | [`Day-27-ServiceMeshSidecar`](./Day-27-DistributedLockManager/distributedLockManager.js) | Transparent inbound/outbound mTLS sidecar proxy with dynamic service discovery |  ✅ Completed |
 | **Day 28** | `Day-28-BGPStyleAnycastRouter` | Health-weighted multi-region edge routing with latency-based failover | ⏳ Upcoming |
 | **Day 29** | `Day-29-ChaosNetworkInjector` | Programmable fault-injection proxy (packet delay, jitter, bandwidth throttling & random connection resets) | ⏳ Upcoming |
 | **Day 30** | `Day-30-NetPulseCapstone` | **Grand Finale:** Unified L4/L7 Edge Gateway (`NetPulse Core`) with TLS, Rate Limiting, Circuit Breaking & Live Telemetry | ⏳ Upcoming |
