@@ -55,7 +55,7 @@ Following the completion of **[DevPulse](https://github.com/roh155/devpulse)** (
 | **Day 27** | [`Day-27-ServiceMeshSidecar`](./Day-27-DistributedLockManager/distributedLockManager.js) | Transparent inbound/outbound mTLS sidecar proxy with dynamic service discovery |  ✅ Completed |
 | **Day 28** |[ `Day-28-BGPStyleAnycastRouter`](./Day-28-ConsistentHashCache/consistentHashRing.js) | Health-weighted multi-region edge routing with latency-based failover | ✅ Completed |
 | **Day 29** | [`Day-29-ChaosNetworkInjector`](./Day-29-DistributedTracing/w3cTraceEngine.js) | Programmable fault-injection proxy (packet delay, jitter, bandwidth throttling & random connection resets) | ✅ Completed  |
-| **Day 30** | `Day-30-NetPulseCapstone` | **Grand Finale:** Unified L4/L7 Edge Gateway (`NetPulse Core`) with TLS, Rate Limiting, Circuit Breaking & Live Telemetry | ⏳ Upcoming |
+| **Day 30** | [`Day-30-NetPulseCapstone`](./Day-30-UnifiedMeshGateway/netpulseMesh.js) | **Grand Finale:** Unified L4/L7 Edge Gateway (`NetPulse Core`) with TLS, Rate Limiting, Circuit Breaking & Live Telemetry | ✅ Completed |
 
 ---
 
